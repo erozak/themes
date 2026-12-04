@@ -3,8 +3,8 @@ shortname: vrWBxS8pvyySceZk
 isDark: 0
 tinted: 0
 //Fallback for undefined parameters. Available values=Day, Day Classic, Dark, Tinted Blue, Mojave
-parent: Day Classic
-copyright: Telegram
+parent: Day
+copyright: Erozak
 basicAccent: #13706A
 background: #FFFFFF
 text: #10302D
@@ -33,15 +33,15 @@ selectMessage: #DDF2EC
 monospacedPre: #0F4F4A
 monospacedCode: #C2410C
 monospacedPreBubble_incoming: #0F4F4A
-monospacedPreBubble_outgoing: #0F4F4A
+monospacedPreBubble_outgoing: #082F2C
 monospacedCodeBubble_incoming: #C2410C
-monospacedCodeBubble_outgoing: #0F4F4A
+monospacedCodeBubble_outgoing: #7C2D12
 selectTextBubble_incoming: #BFE3DB
 selectTextBubble_outgoing: #A8D8CD
 bubbleBackground_incoming: #FFFFFF
-bubbleBackground_outgoing: #D6F1EA
+bubbleBackground_outgoing: #9CC2BE
 bubbleBorder_incoming: #7FA8A299
-bubbleBorder_outgoing: #D6F1EA
+bubbleBorder_outgoing: #9CC2BE
 grayTextBubble_incoming: #7E9592
 grayTextBubble_outgoing: #3E8077
 grayIconBubble_incoming: #7E9592
@@ -103,7 +103,7 @@ peerAvatarBlueBottom: #2D8BB8
 peerAvatarPinkTop: #E9A8D6
 peerAvatarPinkBottom: #C766B8
 bubbleBackgroundHighlight_incoming: #E3F4F0
-bubbleBackgroundHighlight_outgoing: #BEE6DC
+bubbleBackgroundHighlight_outgoing: #88B3AE
 chatDateActive: #FFFFFF
 chatDateText: #5E7C78
 revealAction_neutral1_background: #2F8FB8
